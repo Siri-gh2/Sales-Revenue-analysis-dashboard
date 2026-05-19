@@ -99,4 +99,4 @@ Passionate about Data Analytics, Business Intelligence, and Software Development
 
 ---
 
-<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/1fd35b20-3b66-4716-86b8-e9a455eaaf3a" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/084d7ebb-302a-4fd9-ac18-d93d29f260cb" />
