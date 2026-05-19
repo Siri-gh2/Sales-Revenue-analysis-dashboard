@@ -87,7 +87,7 @@ Through this project, I learned:
 
 ## Project Preview
 
-_Add dashboard screenshots here_
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/084d7ebb-302a-4fd9-ac18-d93d29f260cb" />
 
 ---
 
@@ -98,5 +98,3 @@ B.Tech CSE Student
 Passionate about Data Analytics, Business Intelligence, and Software Development.
 
 ---
-
-<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/084d7ebb-302a-4fd9-ac18-d93d29f260cb" />
